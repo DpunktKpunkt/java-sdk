@@ -10,7 +10,7 @@ import com.unzer.payment.communication.json.JsonErrorObject;
 import com.unzer.payment.util.SDKInfo;
 import org.apache.hc.core5.http.HttpStatus;
 
-import javax.xml.bind.DatatypeConverter;
+import jakarta.xml.bind.DatatypeConverter;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
