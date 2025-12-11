@@ -6,7 +6,7 @@ This SDK provides for an easy way to connect to the Unzer Rest API.
 
 ## Requirements
 
-Java 1.8 or later.
+Java 21 or later.
 
 ## Installation
 
@@ -14,7 +14,7 @@ Java 1.8 or later.
 <dependency>
   <groupId>com.unzer.payment</groupId>
   <artifactId>java-sdk</artifactId>
-    <version>5.2.0</version>
+    <version>5.8.2-java21</version>
 </dependency>
 ```
 
